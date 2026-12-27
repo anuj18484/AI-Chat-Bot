@@ -52,10 +52,10 @@ DB_URL = os.environ.get("DB_URL", "")
 
 # 📸 PHOTO LINKS (Catbox)
 GIRLFRIEND_PICS = [
-    "https://files.catbox.moe/bpwio3.png",
-    "https://files.catbox.moe/2j6xk8.png",
-    "https://files.catbox.moe/6x5vds.png",
-    "https://files.catbox.moe/q4slk0.png"
+    "https://files.catbox.moe/ld5ubv.jpg",
+    "https://files.catbox.moe/xyr27f.jpg",
+    "https://files.catbox.moe/uhqkcg.jpg",
+    "https://files.catbox.moe/p668jw.jpg"
 ]
 
 # 🎭 MOOD PERSONALITIES
